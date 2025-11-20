@@ -1,0 +1,13 @@
+version: "3.9"
+
+services:
+  hairstyle-app:
+    build: .
+    container_name: hairstyle_app
+    ports:
+      - "8080:8080"
+    env_file:
+      - .env
+    volumes:
+      - ./temp_uploads:/app/temp_uploads
+    restart: always
